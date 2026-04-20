@@ -4,4 +4,4 @@
 
 Interests: network security, cloud security, and applications of machine learning in security contexts.
 
-Connect on: www.linkedin.com/in/vanessawoldh
+Connect on [LinkedIn](https://www.linkedin.com/in/vanessawoldh).
